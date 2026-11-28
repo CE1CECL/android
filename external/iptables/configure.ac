@@ -58,9 +58,9 @@ AX_CHECK_LINKER_FLAGS([-Wl,--no-as-needed],
 	[libiptc_LDFLAGS2="-Wl,--no-as-needed"])
 AC_SUBST([libiptc_LDFLAGS2])
 
-AC_MSG_CHECKING([whether $LD knows -Wl,--no-undefined])
+AC_MSG_CHECKING([whether $LD knows -Wl,--allow-shlib-undefined])
 saved_LDFLAGS="$LDFLAGS";
-LDFLAGS="-Wl,--no-undefined";
+LDFLAGS="-Wl,--allow-shlib-undefined";
 AC_LINK_IFELSE([AC_LANG_SOURCE([int main(void) {}])],
 	[noundef_LDFLAGS="$LDFLAGS"; AC_MSG_RESULT([yes])],
 	[AC_MSG_RESULT([no])]

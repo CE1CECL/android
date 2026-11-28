@@ -43,7 +43,7 @@ index 9a2851d..61e5643 100644
 +	-Wno-multichar -Wl,-z,noexecstack -Wno-format-security -Wstrict-aliasing=2 \
 +	-W -Wall -Wno-unused -Winit-self -Wpointer-arith -Wno-return-type -Wno-non-virtual-dtor \
 +	-Wno-address -Wno-sequence-point \
-+	-Wno-format-security -Wl,--no-undefined
++	-Wno-format-security -Wl,--allow-shlib-undefined
 +endif
 +
  # ARM specific options.

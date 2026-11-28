@@ -76,7 +76,7 @@ addvar CFLAGS -fno-exceptions -Wno-multichar -msoft-float -fpic \
     -Os -fomit-frame-pointer -fno-strict-aliasing -finline-limit=64
 addvar LDFLAGS -nostdlib -Bdynamic -Wl,-T,$aospdir/build/core/armelf.x \
     -Wl,-dynamic-linker,/system/bin/linker -Wl,--gc-sections \
-    -Wl,-z,nocopyreloc -Wl,--no-undefined \
+    -Wl,-z,nocopyreloc -Wl,--allow-shlib-undefined \
     $aospdir/out/target/product/generic/obj/lib/crtbegin_dynamic.o
 addvar LIBS -L$aospdir/out/target/product/generic/obj/lib \
     -Wl,-rpath-link=$aospdir/out/target/product/generic/obj/lib -lc \
