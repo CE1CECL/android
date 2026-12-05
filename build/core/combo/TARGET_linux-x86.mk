@@ -115,9 +115,11 @@ TARGET_GLOBAL_CPPFLAGS += \
 # however, there have been reports that this is sometimes not the case. So make
 # them explicit here unless we have the time to carefully check it
 #
-TARGET_GLOBAL_CFLAGS += -mstackrealign -mno-mmx -mno-sse -mfpmath=387 -m32
+TARGET_GLOBAL_CFLAGS += -mstackrealign -march=i486 -mtune=i386 -mfpmath=387 -mno-mmx -mno-sse -m32
 
 TARGET_GLOBAL_CPPFLAGS += -march=i486 -mtune=i386 -mfpmath=387 -mno-mmx -mno-sse
+
+TARGET_GLOBAL_CLANG_FLAGS += -march=i486 -mtune=i386 -mfpmath=387 -mno-mmx -mno-sse
 
 # XXX: This flag is probably redundant. I believe our toolchain always sets
 # it by default. Consider for removal.
