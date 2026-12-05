@@ -86,7 +86,7 @@ endif
 KERNEL_HEADERS := $(KERNEL_HEADERS_COMMON) $(KERNEL_HEADERS_ARCH)
 
 TARGET_GLOBAL_CFLAGS += \
-			-O2 \
+			-Os \
 			-Ulinux \
 			-Wa,--noexecstack \
 			-Wno-format-security \
@@ -117,18 +117,7 @@ TARGET_GLOBAL_CPPFLAGS += \
 #
 TARGET_GLOBAL_CFLAGS += -mstackrealign -mno-mmx -mno-sse -mfpmath=387 -m32
 
-# XXX: These flags should not be defined here anymore. Instead, the Android.mk
-# of the modules that depend on these features should instead check the
-# corresponding macros (e.g. ARCH_X86_HAVE_SSE2 and ARCH_X86_HAVE_SSSE3)
-# Keep them here until this is all cleared up.
-#
-ifeq ($(ARCH_X86_HAVE_SSE2),true)
-TARGET_GLOBAL_CFLAGS += -DUSE_SSE2
-endif
-
-ifeq ($(ARCH_X86_HAVE_SSSE3),true)   # yes, really SSSE3, not SSE3!
-TARGET_GLOBAL_CFLAGS += -DUSE_SSSE3
-endif
+TARGET_GLOBAL_CPPFLAGS += -march=i486 -mtune=i386 -mfpmath=387 -mno-mmx -mno-sse
 
 # XXX: This flag is probably redundant. I believe our toolchain always sets
 # it by default. Consider for removal.
