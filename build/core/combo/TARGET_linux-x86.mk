@@ -75,7 +75,7 @@ endif
 KERNEL_HEADERS := $(KERNEL_HEADERS_COMMON) $(KERNEL_HEADERS_ARCH)
 
 TARGET_GLOBAL_CFLAGS += \
-			-O2 \
+			-Os \
 			-Ulinux \
 			-Wa,--noexecstack \
 			-Wno-format-security \
@@ -104,7 +104,9 @@ TARGET_GLOBAL_CFLAGS += -fno-stack-protector
 TARGET_GLOBAL_CPPFLAGS += \
 			-fno-use-cxa-atexit
 
-TARGET_GLOBAL_CFLAGS += -march=i486 -mtune=i386 -mfpmath=387 -mno-sse
+TARGET_GLOBAL_CFLAGS += -march=i486 -mtune=i386 -mfpmath=387 -mno-mmx -mno-sse
+
+TARGET_GLOBAL_CPPFLAGS += -march=i486 -mtune=i386 -mfpmath=387 -mno-mmx -mno-sse
 
 TARGET_GLOBAL_CFLAGS += -mbionic
 TARGET_GLOBAL_CFLAGS += -D__ANDROID__
