@@ -1,5 +1,5 @@
 name: android
-on: [workflow_dispatch, push]
+on: [workflow_dispatch]
 jobs:
   android-gingerbread-full-userdebug-rootfs:
     runs-on: ubuntu-latest
@@ -61,6 +61,16 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
+          sudo git clone --depth=1 --single-branch --branch=trunk http://github.com/CE1CECL/android android-trunk
+          cd android-trunk
+          sudo rm -rf android-gingerbread-full-userdebug-rootfs.tar.gz
+          sudo git add -Avf
+          sudo cp -rfna /android-gingerbread-full-userdebug-rootfs.tar.gz ./
+          sudo git add -Avf
+          sudo git commit -s -m "android-gingerbread-full-userdebug-rootfs"
+          sudo git push -f origin HEAD:refs/heads/trunk
+          cd ..
+          rm -rf android-trunk
       - name: upload
         uses: actions/upload-artifact@v4
         with:
@@ -126,6 +136,16 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
+          sudo git clone --depth=1 --single-branch --branch=trunk http://github.com/CE1CECL/android android-trunk
+          cd android-trunk
+          sudo rm -rf android-gingerbread-full_armv5-userdebug-rootfs.tar.gz
+          sudo git add -Avf
+          sudo cp -rfna /android-gingerbread-full_armv5-userdebug-rootfs.tar.gz ./
+          sudo git add -Avf
+          sudo git commit -s -m "android-gingerbread-full_armv5-userdebug-rootfs"
+          sudo git push -f origin HEAD:refs/heads/trunk
+          cd ..
+          rm -rf android-trunk
       - name: upload
         uses: actions/upload-artifact@v4
         with:
@@ -191,6 +211,16 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
+          sudo git clone --depth=1 --single-branch --branch=trunk http://github.com/CE1CECL/android android-trunk
+          cd android-trunk
+          sudo rm -rf android-gingerbread-full_x86-userdebug-rootfs.tar.gz
+          sudo git add -Avf
+          sudo cp -rfna /android-gingerbread-full_x86-userdebug-rootfs.tar.gz ./
+          sudo git add -Avf
+          sudo git commit -s -m "android-gingerbread-full_x86-userdebug-rootfs"
+          sudo git push -f origin HEAD:refs/heads/trunk
+          cd ..
+          rm -rf android-trunk
       - name: upload
         uses: actions/upload-artifact@v4
         with:
@@ -256,6 +286,16 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
+          sudo git clone --depth=1 --single-branch --branch=trunk http://github.com/CE1CECL/android android-trunk
+          cd android-trunk
+          sudo rm -rf android-CyanogenMod-gingerbread-full-userdebug-rootfs.tar.gz
+          sudo git add -Avf
+          sudo cp -rfna /android-CyanogenMod-gingerbread-full-userdebug-rootfs.tar.gz ./
+          sudo git add -Avf
+          sudo git commit -s -m "android-CyanogenMod-gingerbread-full-userdebug-rootfs"
+          sudo git push -f origin HEAD:refs/heads/trunk
+          cd ..
+          rm -rf android-trunk
       - name: upload
         uses: actions/upload-artifact@v4
         with:
@@ -321,6 +361,16 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
+          sudo git clone --depth=1 --single-branch --branch=trunk http://github.com/CE1CECL/android android-trunk
+          cd android-trunk
+          sudo rm -rf android-CyanogenMod-gingerbread-full_armv5-userdebug-rootfs.tar.gz
+          sudo git add -Avf
+          sudo cp -rfna /android-CyanogenMod-gingerbread-full_armv5-userdebug-rootfs.tar.gz ./
+          sudo git add -Avf
+          sudo git commit -s -m "android-CyanogenMod-gingerbread-full_armv5-userdebug-rootfs"
+          sudo git push -f origin HEAD:refs/heads/trunk
+          cd ..
+          rm -rf android-trunk
       - name: upload
         uses: actions/upload-artifact@v4
         with:
@@ -386,6 +436,16 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
+          sudo git clone --depth=1 --single-branch --branch=trunk http://github.com/CE1CECL/android android-trunk
+          cd android-trunk
+          sudo rm -rf android-CyanogenMod-gingerbread-full_x86-userdebug-rootfs.tar.gz
+          sudo git add -Avf
+          sudo cp -rfna /android-CyanogenMod-gingerbread-full_x86-userdebug-rootfs.tar.gz ./
+          sudo git add -Avf
+          sudo git commit -s -m "android-CyanogenMod-gingerbread-full_x86-userdebug-rootfs"
+          sudo git push -f origin HEAD:refs/heads/trunk
+          cd ..
+          rm -rf android-trunk
       - name: upload
         uses: actions/upload-artifact@v4
         with:
@@ -451,6 +511,16 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
+          sudo git clone --depth=1 --single-branch --branch=trunk http://github.com/CE1CECL/android android-trunk
+          cd android-trunk
+          sudo rm -rf android-ics-mr1-full-userdebug-rootfs.tar.gz
+          sudo git add -Avf
+          sudo cp -rfna /android-ics-mr1-full-userdebug-rootfs.tar.gz ./
+          sudo git add -Avf
+          sudo git commit -s -m "android-ics-mr1-full-userdebug-rootfs"
+          sudo git push -f origin HEAD:refs/heads/trunk
+          cd ..
+          rm -rf android-trunk
       - name: upload
         uses: actions/upload-artifact@v4
         with:
@@ -516,6 +586,16 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
+          sudo git clone --depth=1 --single-branch --branch=trunk http://github.com/CE1CECL/android android-trunk
+          cd android-trunk
+          sudo rm -rf android-ics-mr1-full_armv5-userdebug-rootfs.tar.gz
+          sudo git add -Avf
+          sudo cp -rfna /android-ics-mr1-full_armv5-userdebug-rootfs.tar.gz ./
+          sudo git add -Avf
+          sudo git commit -s -m "android-ics-mr1-full_armv5-userdebug-rootfs"
+          sudo git push -f origin HEAD:refs/heads/trunk
+          cd ..
+          rm -rf android-trunk
       - name: upload
         uses: actions/upload-artifact@v4
         with:
@@ -581,6 +661,16 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
+          sudo git clone --depth=1 --single-branch --branch=trunk http://github.com/CE1CECL/android android-trunk
+          cd android-trunk
+          sudo rm -rf android-ics-mr1-full_x86-userdebug-rootfs.tar.gz
+          sudo git add -Avf
+          sudo cp -rfna /android-ics-mr1-full_x86-userdebug-rootfs.tar.gz ./
+          sudo git add -Avf
+          sudo git commit -s -m "android-ics-mr1-full_x86-userdebug-rootfs"
+          sudo git push -f origin HEAD:refs/heads/trunk
+          cd ..
+          rm -rf android-trunk
       - name: upload
         uses: actions/upload-artifact@v4
         with:
@@ -646,6 +736,16 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
+          sudo git clone --depth=1 --single-branch --branch=trunk http://github.com/CE1CECL/android android-trunk
+          cd android-trunk
+          sudo rm -rf android-CyanogenMod-ics-mr1-full-userdebug-rootfs.tar.gz
+          sudo git add -Avf
+          sudo cp -rfna /android-CyanogenMod-ics-mr1-full-userdebug-rootfs.tar.gz ./
+          sudo git add -Avf
+          sudo git commit -s -m "android-CyanogenMod-ics-mr1-full-userdebug-rootfs"
+          sudo git push -f origin HEAD:refs/heads/trunk
+          cd ..
+          rm -rf android-trunk
       - name: upload
         uses: actions/upload-artifact@v4
         with:
@@ -711,6 +811,16 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
+          sudo git clone --depth=1 --single-branch --branch=trunk http://github.com/CE1CECL/android android-trunk
+          cd android-trunk
+          sudo rm -rf android-CyanogenMod-ics-mr1-full_armv5-userdebug-rootfs.tar.gz
+          sudo git add -Avf
+          sudo cp -rfna /android-CyanogenMod-ics-mr1-full_armv5-userdebug-rootfs.tar.gz ./
+          sudo git add -Avf
+          sudo git commit -s -m "android-CyanogenMod-ics-mr1-full_armv5-userdebug-rootfs"
+          sudo git push -f origin HEAD:refs/heads/trunk
+          cd ..
+          rm -rf android-trunk
       - name: upload
         uses: actions/upload-artifact@v4
         with:
@@ -776,6 +886,16 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
+          sudo git clone --depth=1 --single-branch --branch=trunk http://github.com/CE1CECL/android android-trunk
+          cd android-trunk
+          sudo rm -rf android-CyanogenMod-ics-mr1-full_x86-userdebug-rootfs.tar.gz
+          sudo git add -Avf
+          sudo cp -rfna /android-CyanogenMod-ics-mr1-full_x86-userdebug-rootfs.tar.gz ./
+          sudo git add -Avf
+          sudo git commit -s -m "android-CyanogenMod-ics-mr1-full_x86-userdebug-rootfs"
+          sudo git push -f origin HEAD:refs/heads/trunk
+          cd ..
+          rm -rf android-trunk
       - name: upload
         uses: actions/upload-artifact@v4
         with:
@@ -841,6 +961,16 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
+          sudo git clone --depth=1 --single-branch --branch=trunk http://github.com/CE1CECL/android android-trunk
+          cd android-trunk
+          sudo rm -rf android-jb-mr2.0.0-full-userdebug-rootfs.tar.gz
+          sudo git add -Avf
+          sudo cp -rfna /android-jb-mr2.0.0-full-userdebug-rootfs.tar.gz ./
+          sudo git add -Avf
+          sudo git commit -s -m "android-jb-mr2.0.0-full-userdebug-rootfs"
+          sudo git push -f origin HEAD:refs/heads/trunk
+          cd ..
+          rm -rf android-trunk
       - name: upload
         uses: actions/upload-artifact@v4
         with:
@@ -906,6 +1036,16 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
+          sudo git clone --depth=1 --single-branch --branch=trunk http://github.com/CE1CECL/android android-trunk
+          cd android-trunk
+          sudo rm -rf android-jb-mr2.0.0-full_armv5-userdebug-rootfs.tar.gz
+          sudo git add -Avf
+          sudo cp -rfna /android-jb-mr2.0.0-full_armv5-userdebug-rootfs.tar.gz ./
+          sudo git add -Avf
+          sudo git commit -s -m "android-jb-mr2.0.0-full_armv5-userdebug-rootfs"
+          sudo git push -f origin HEAD:refs/heads/trunk
+          cd ..
+          rm -rf android-trunk
       - name: upload
         uses: actions/upload-artifact@v4
         with:
@@ -971,6 +1111,16 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
+          sudo git clone --depth=1 --single-branch --branch=trunk http://github.com/CE1CECL/android android-trunk
+          cd android-trunk
+          sudo rm -rf android-jb-mr2.0.0-full_x86-userdebug-rootfs.tar.gz
+          sudo git add -Avf
+          sudo cp -rfna /android-jb-mr2.0.0-full_x86-userdebug-rootfs.tar.gz ./
+          sudo git add -Avf
+          sudo git commit -s -m "android-jb-mr2.0.0-full_x86-userdebug-rootfs"
+          sudo git push -f origin HEAD:refs/heads/trunk
+          cd ..
+          rm -rf android-trunk
       - name: upload
         uses: actions/upload-artifact@v4
         with:
@@ -1036,6 +1186,16 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
+          sudo git clone --depth=1 --single-branch --branch=trunk http://github.com/CE1CECL/android android-trunk
+          cd android-trunk
+          sudo rm -rf android-CyanogenMod-jb-mr2_0_0-full-userdebug-rootfs.tar.gz
+          sudo git add -Avf
+          sudo cp -rfna /android-CyanogenMod-jb-mr2_0_0-full-userdebug-rootfs.tar.gz ./
+          sudo git add -Avf
+          sudo git commit -s -m "android-CyanogenMod-jb-mr2_0_0-full-userdebug-rootfs"
+          sudo git push -f origin HEAD:refs/heads/trunk
+          cd ..
+          rm -rf android-trunk
       - name: upload
         uses: actions/upload-artifact@v4
         with:
@@ -1101,6 +1261,16 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
+          sudo git clone --depth=1 --single-branch --branch=trunk http://github.com/CE1CECL/android android-trunk
+          cd android-trunk
+          sudo rm -rf android-CyanogenMod-jb-mr2_0_0-full_armv5-userdebug-rootfs.tar.gz
+          sudo git add -Avf
+          sudo cp -rfna /android-CyanogenMod-jb-mr2_0_0-full_armv5-userdebug-rootfs.tar.gz ./
+          sudo git add -Avf
+          sudo git commit -s -m "android-CyanogenMod-jb-mr2_0_0-full_armv5-userdebug-rootfs"
+          sudo git push -f origin HEAD:refs/heads/trunk
+          cd ..
+          rm -rf android-trunk
       - name: upload
         uses: actions/upload-artifact@v4
         with:
@@ -1166,6 +1336,16 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
+          sudo git clone --depth=1 --single-branch --branch=trunk http://github.com/CE1CECL/android android-trunk
+          cd android-trunk
+          sudo rm -rf android-CyanogenMod-jb-mr2_0_0-full_x86-userdebug-rootfs.tar.gz
+          sudo git add -Avf
+          sudo cp -rfna /android-CyanogenMod-jb-mr2_0_0-full_x86-userdebug-rootfs.tar.gz ./
+          sudo git add -Avf
+          sudo git commit -s -m "android-CyanogenMod-jb-mr2_0_0-full_x86-userdebug-rootfs"
+          sudo git push -f origin HEAD:refs/heads/trunk
+          cd ..
+          rm -rf android-trunk
       - name: upload
         uses: actions/upload-artifact@v4
         with:
@@ -1231,6 +1411,16 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
+          sudo git clone --depth=1 --single-branch --branch=trunk http://github.com/CE1CECL/android android-trunk
+          cd android-trunk
+          sudo rm -rf android-kitkat-mr2_2-full-userdebug-rootfs.tar.gz
+          sudo git add -Avf
+          sudo cp -rfna /android-kitkat-mr2_2-full-userdebug-rootfs.tar.gz ./
+          sudo git add -Avf
+          sudo git commit -s -m "android-kitkat-mr2_2-full-userdebug-rootfs"
+          sudo git push -f origin HEAD:refs/heads/trunk
+          cd ..
+          rm -rf android-trunk
       - name: upload
         uses: actions/upload-artifact@v4
         with:
@@ -1296,6 +1486,16 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
+          sudo git clone --depth=1 --single-branch --branch=trunk http://github.com/CE1CECL/android android-trunk
+          cd android-trunk
+          sudo rm -rf android-kitkat-mr2_2-full_armv5-userdebug-rootfs.tar.gz
+          sudo git add -Avf
+          sudo cp -rfna /android-kitkat-mr2_2-full_armv5-userdebug-rootfs.tar.gz ./
+          sudo git add -Avf
+          sudo git commit -s -m "android-kitkat-mr2_2-full_armv5-userdebug-rootfs"
+          sudo git push -f origin HEAD:refs/heads/trunk
+          cd ..
+          rm -rf android-trunk
       - name: upload
         uses: actions/upload-artifact@v4
         with:
@@ -1361,6 +1561,16 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
+          sudo git clone --depth=1 --single-branch --branch=trunk http://github.com/CE1CECL/android android-trunk
+          cd android-trunk
+          sudo rm -rf android-kitkat-mr2_2-full_x86-userdebug-rootfs.tar.gz
+          sudo git add -Avf
+          sudo cp -rfna /android-kitkat-mr2_2-full_x86-userdebug-rootfs.tar.gz ./
+          sudo git add -Avf
+          sudo git commit -s -m "android-kitkat-mr2_2-full_x86-userdebug-rootfs"
+          sudo git push -f origin HEAD:refs/heads/trunk
+          cd ..
+          rm -rf android-trunk
       - name: upload
         uses: actions/upload-artifact@v4
         with:
@@ -1426,6 +1636,16 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
+          sudo git clone --depth=1 --single-branch --branch=trunk http://github.com/CE1CECL/android android-trunk
+          cd android-trunk
+          sudo rm -rf android-CyanogenMod-kitkat-mr2_2-full-userdebug-rootfs.tar.gz
+          sudo git add -Avf
+          sudo cp -rfna /android-CyanogenMod-kitkat-mr2_2-full-userdebug-rootfs.tar.gz ./
+          sudo git add -Avf
+          sudo git commit -s -m "android-CyanogenMod-kitkat-mr2_2-full-userdebug-rootfs"
+          sudo git push -f origin HEAD:refs/heads/trunk
+          cd ..
+          rm -rf android-trunk
       - name: upload
         uses: actions/upload-artifact@v4
         with:
@@ -1491,6 +1711,16 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
+          sudo git clone --depth=1 --single-branch --branch=trunk http://github.com/CE1CECL/android android-trunk
+          cd android-trunk
+          sudo rm -rf android-CyanogenMod-kitkat-mr2_2-full_armv5-userdebug-rootfs.tar.gz
+          sudo git add -Avf
+          sudo cp -rfna /android-CyanogenMod-kitkat-mr2_2-full_armv5-userdebug-rootfs.tar.gz ./
+          sudo git add -Avf
+          sudo git commit -s -m "android-CyanogenMod-kitkat-mr2_2-full_armv5-userdebug-rootfs"
+          sudo git push -f origin HEAD:refs/heads/trunk
+          cd ..
+          rm -rf android-trunk
       - name: upload
         uses: actions/upload-artifact@v4
         with:
@@ -1556,6 +1786,16 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
+          sudo git clone --depth=1 --single-branch --branch=trunk http://github.com/CE1CECL/android android-trunk
+          cd android-trunk
+          sudo rm -rf android-CyanogenMod-kitkat-mr2_2-full_x86-userdebug-rootfs.tar.gz
+          sudo git add -Avf
+          sudo cp -rfna /android-CyanogenMod-kitkat-mr2_2-full_x86-userdebug-rootfs.tar.gz ./
+          sudo git add -Avf
+          sudo git commit -s -m "android-CyanogenMod-kitkat-mr2_2-full_x86-userdebug-rootfs"
+          sudo git push -f origin HEAD:refs/heads/trunk
+          cd ..
+          rm -rf android-trunk
       - name: upload
         uses: actions/upload-artifact@v4
         with:
