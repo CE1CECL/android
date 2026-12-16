@@ -61,7 +61,7 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
-          sudo git clone --depth=1 --single-branch --branch=trunk http://github.com/CE1CECL/android android-trunk
+          sudo git clone --depth=1 --single-branch --branch=trunk http://ghp:${GH_TOKEN}@github.com/CE1CECL/android android-trunk
           cd android-trunk
           sudo rm -rf android-gingerbread-full-userdebug-rootfs.tar.gz
           sudo git add -Avf
@@ -136,7 +136,7 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
-          sudo git clone --depth=1 --single-branch --branch=trunk http://github.com/CE1CECL/android android-trunk
+          sudo git clone --depth=1 --single-branch --branch=trunk http://ghp:${GH_TOKEN}@github.com/CE1CECL/android android-trunk
           cd android-trunk
           sudo rm -rf android-gingerbread-full_armv5-userdebug-rootfs.tar.gz
           sudo git add -Avf
@@ -211,7 +211,7 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
-          sudo git clone --depth=1 --single-branch --branch=trunk http://github.com/CE1CECL/android android-trunk
+          sudo git clone --depth=1 --single-branch --branch=trunk http://ghp:${GH_TOKEN}@github.com/CE1CECL/android android-trunk
           cd android-trunk
           sudo rm -rf android-gingerbread-full_x86-userdebug-rootfs.tar.gz
           sudo git add -Avf
@@ -286,7 +286,7 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
-          sudo git clone --depth=1 --single-branch --branch=trunk http://github.com/CE1CECL/android android-trunk
+          sudo git clone --depth=1 --single-branch --branch=trunk http://ghp:${GH_TOKEN}@github.com/CE1CECL/android android-trunk
           cd android-trunk
           sudo rm -rf android-CyanogenMod-gingerbread-full-userdebug-rootfs.tar.gz
           sudo git add -Avf
@@ -361,7 +361,7 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
-          sudo git clone --depth=1 --single-branch --branch=trunk http://github.com/CE1CECL/android android-trunk
+          sudo git clone --depth=1 --single-branch --branch=trunk http://ghp:${GH_TOKEN}@github.com/CE1CECL/android android-trunk
           cd android-trunk
           sudo rm -rf android-CyanogenMod-gingerbread-full_armv5-userdebug-rootfs.tar.gz
           sudo git add -Avf
@@ -436,7 +436,7 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
-          sudo git clone --depth=1 --single-branch --branch=trunk http://github.com/CE1CECL/android android-trunk
+          sudo git clone --depth=1 --single-branch --branch=trunk http://ghp:${GH_TOKEN}@github.com/CE1CECL/android android-trunk
           cd android-trunk
           sudo rm -rf android-CyanogenMod-gingerbread-full_x86-userdebug-rootfs.tar.gz
           sudo git add -Avf
@@ -511,7 +511,7 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
-          sudo git clone --depth=1 --single-branch --branch=trunk http://github.com/CE1CECL/android android-trunk
+          sudo git clone --depth=1 --single-branch --branch=trunk http://ghp:${GH_TOKEN}@github.com/CE1CECL/android android-trunk
           cd android-trunk
           sudo rm -rf android-ics-mr1-full-userdebug-rootfs.tar.gz
           sudo git add -Avf
@@ -586,7 +586,7 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
-          sudo git clone --depth=1 --single-branch --branch=trunk http://github.com/CE1CECL/android android-trunk
+          sudo git clone --depth=1 --single-branch --branch=trunk http://ghp:${GH_TOKEN}@github.com/CE1CECL/android android-trunk
           cd android-trunk
           sudo rm -rf android-ics-mr1-full_armv5-userdebug-rootfs.tar.gz
           sudo git add -Avf
@@ -661,7 +661,7 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
-          sudo git clone --depth=1 --single-branch --branch=trunk http://github.com/CE1CECL/android android-trunk
+          sudo git clone --depth=1 --single-branch --branch=trunk http://ghp:${GH_TOKEN}@github.com/CE1CECL/android android-trunk
           cd android-trunk
           sudo rm -rf android-ics-mr1-full_x86-userdebug-rootfs.tar.gz
           sudo git add -Avf
@@ -736,7 +736,7 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
-          sudo git clone --depth=1 --single-branch --branch=trunk http://github.com/CE1CECL/android android-trunk
+          sudo git clone --depth=1 --single-branch --branch=trunk http://ghp:${GH_TOKEN}@github.com/CE1CECL/android android-trunk
           cd android-trunk
           sudo rm -rf android-CyanogenMod-ics-mr1-full-userdebug-rootfs.tar.gz
           sudo git add -Avf
@@ -811,7 +811,7 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
-          sudo git clone --depth=1 --single-branch --branch=trunk http://github.com/CE1CECL/android android-trunk
+          sudo git clone --depth=1 --single-branch --branch=trunk http://ghp:${GH_TOKEN}@github.com/CE1CECL/android android-trunk
           cd android-trunk
           sudo rm -rf android-CyanogenMod-ics-mr1-full_armv5-userdebug-rootfs.tar.gz
           sudo git add -Avf
@@ -886,7 +886,7 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
-          sudo git clone --depth=1 --single-branch --branch=trunk http://github.com/CE1CECL/android android-trunk
+          sudo git clone --depth=1 --single-branch --branch=trunk http://ghp:${GH_TOKEN}@github.com/CE1CECL/android android-trunk
           cd android-trunk
           sudo rm -rf android-CyanogenMod-ics-mr1-full_x86-userdebug-rootfs.tar.gz
           sudo git add -Avf
@@ -961,7 +961,7 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
-          sudo git clone --depth=1 --single-branch --branch=trunk http://github.com/CE1CECL/android android-trunk
+          sudo git clone --depth=1 --single-branch --branch=trunk http://ghp:${GH_TOKEN}@github.com/CE1CECL/android android-trunk
           cd android-trunk
           sudo rm -rf android-jb-mr2.0.0-full-userdebug-rootfs.tar.gz
           sudo git add -Avf
@@ -1036,7 +1036,7 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
-          sudo git clone --depth=1 --single-branch --branch=trunk http://github.com/CE1CECL/android android-trunk
+          sudo git clone --depth=1 --single-branch --branch=trunk http://ghp:${GH_TOKEN}@github.com/CE1CECL/android android-trunk
           cd android-trunk
           sudo rm -rf android-jb-mr2.0.0-full_armv5-userdebug-rootfs.tar.gz
           sudo git add -Avf
@@ -1111,7 +1111,7 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
-          sudo git clone --depth=1 --single-branch --branch=trunk http://github.com/CE1CECL/android android-trunk
+          sudo git clone --depth=1 --single-branch --branch=trunk http://ghp:${GH_TOKEN}@github.com/CE1CECL/android android-trunk
           cd android-trunk
           sudo rm -rf android-jb-mr2.0.0-full_x86-userdebug-rootfs.tar.gz
           sudo git add -Avf
@@ -1186,7 +1186,7 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
-          sudo git clone --depth=1 --single-branch --branch=trunk http://github.com/CE1CECL/android android-trunk
+          sudo git clone --depth=1 --single-branch --branch=trunk http://ghp:${GH_TOKEN}@github.com/CE1CECL/android android-trunk
           cd android-trunk
           sudo rm -rf android-CyanogenMod-jb-mr2_0_0-full-userdebug-rootfs.tar.gz
           sudo git add -Avf
@@ -1261,7 +1261,7 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
-          sudo git clone --depth=1 --single-branch --branch=trunk http://github.com/CE1CECL/android android-trunk
+          sudo git clone --depth=1 --single-branch --branch=trunk http://ghp:${GH_TOKEN}@github.com/CE1CECL/android android-trunk
           cd android-trunk
           sudo rm -rf android-CyanogenMod-jb-mr2_0_0-full_armv5-userdebug-rootfs.tar.gz
           sudo git add -Avf
@@ -1336,7 +1336,7 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
-          sudo git clone --depth=1 --single-branch --branch=trunk http://github.com/CE1CECL/android android-trunk
+          sudo git clone --depth=1 --single-branch --branch=trunk http://ghp:${GH_TOKEN}@github.com/CE1CECL/android android-trunk
           cd android-trunk
           sudo rm -rf android-CyanogenMod-jb-mr2_0_0-full_x86-userdebug-rootfs.tar.gz
           sudo git add -Avf
@@ -1411,7 +1411,7 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
-          sudo git clone --depth=1 --single-branch --branch=trunk http://github.com/CE1CECL/android android-trunk
+          sudo git clone --depth=1 --single-branch --branch=trunk http://ghp:${GH_TOKEN}@github.com/CE1CECL/android android-trunk
           cd android-trunk
           sudo rm -rf android-kitkat-mr2_2-full-userdebug-rootfs.tar.gz
           sudo git add -Avf
@@ -1486,7 +1486,7 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
-          sudo git clone --depth=1 --single-branch --branch=trunk http://github.com/CE1CECL/android android-trunk
+          sudo git clone --depth=1 --single-branch --branch=trunk http://ghp:${GH_TOKEN}@github.com/CE1CECL/android android-trunk
           cd android-trunk
           sudo rm -rf android-kitkat-mr2_2-full_armv5-userdebug-rootfs.tar.gz
           sudo git add -Avf
@@ -1561,7 +1561,7 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
-          sudo git clone --depth=1 --single-branch --branch=trunk http://github.com/CE1CECL/android android-trunk
+          sudo git clone --depth=1 --single-branch --branch=trunk http://ghp:${GH_TOKEN}@github.com/CE1CECL/android android-trunk
           cd android-trunk
           sudo rm -rf android-kitkat-mr2_2-full_x86-userdebug-rootfs.tar.gz
           sudo git add -Avf
@@ -1636,7 +1636,7 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
-          sudo git clone --depth=1 --single-branch --branch=trunk http://github.com/CE1CECL/android android-trunk
+          sudo git clone --depth=1 --single-branch --branch=trunk http://ghp:${GH_TOKEN}@github.com/CE1CECL/android android-trunk
           cd android-trunk
           sudo rm -rf android-CyanogenMod-kitkat-mr2_2-full-userdebug-rootfs.tar.gz
           sudo git add -Avf
@@ -1711,7 +1711,7 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
-          sudo git clone --depth=1 --single-branch --branch=trunk http://github.com/CE1CECL/android android-trunk
+          sudo git clone --depth=1 --single-branch --branch=trunk http://ghp:${GH_TOKEN}@github.com/CE1CECL/android android-trunk
           cd android-trunk
           sudo rm -rf android-CyanogenMod-kitkat-mr2_2-full_armv5-userdebug-rootfs.tar.gz
           sudo git add -Avf
@@ -1786,7 +1786,7 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
-          sudo git clone --depth=1 --single-branch --branch=trunk http://github.com/CE1CECL/android android-trunk
+          sudo git clone --depth=1 --single-branch --branch=trunk http://ghp:${GH_TOKEN}@github.com/CE1CECL/android android-trunk
           cd android-trunk
           sudo rm -rf android-CyanogenMod-kitkat-mr2_2-full_x86-userdebug-rootfs.tar.gz
           sudo git add -Avf
