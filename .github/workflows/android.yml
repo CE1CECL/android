@@ -45,8 +45,8 @@ jobs:
           echo "lunch \$2" | sudo tee -a build-android.sh
           echo "make -j4 droid" | sudo tee -a build-android.sh
           sudo chmod 0777 build-android.sh
-          sudo git clone --depth=1 --single-branch http://github.com/CE1CECL/JDK android-javadk
-          sudo git clone --depth=1 --single-branch --branch=gingerbread http://github.com/CE1CECL/android android-gingerbread
+          sudo git clone --depth=1 --single-branch http://${{ github.server_url }}:/${{ github.repository_owner }}/JDK android-javadk
+          sudo git clone --depth=1 --single-branch --branch=gingerbread http://${{ github.server_url }}:/${{ github.repository }} android-gingerbread
           cd android-gingerbread
           sudo rm -rf .git
           sudo chroot .. ../build-android.sh $(basename $(pwd)) full-userdebug
@@ -61,7 +61,7 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
-          sudo git clone --depth=1 --single-branch --branch=trunk http://ghp:${{ secrets.GITHUB_TOKEN }}@github.com/CE1CECL/android android-trunk
+          sudo git clone --depth=1 --single-branch --branch=trunk http://${{ github.repository_owner }}:${{ secrets.GITHUB_TOKEN }}@${{ github.server_url }}:/${{ github.repository }} android-trunk
           cd android-trunk
           sudo rm -rf android-gingerbread-full-userdebug-rootfs.tar.gz
           sudo git add -Avf
@@ -120,8 +120,8 @@ jobs:
           echo "lunch \$2" | sudo tee -a build-android.sh
           echo "make -j4 droid" | sudo tee -a build-android.sh
           sudo chmod 0777 build-android.sh
-          sudo git clone --depth=1 --single-branch http://github.com/CE1CECL/JDK android-javadk
-          sudo git clone --depth=1 --single-branch --branch=gingerbread http://github.com/CE1CECL/android android-gingerbread
+          sudo git clone --depth=1 --single-branch http://${{ github.server_url }}:/${{ github.repository_owner }}/JDK android-javadk
+          sudo git clone --depth=1 --single-branch --branch=gingerbread http://${{ github.server_url }}:/${{ github.repository }} android-gingerbread
           cd android-gingerbread
           sudo rm -rf .git
           sudo chroot .. ../build-android.sh $(basename $(pwd)) full_armv5-userdebug
@@ -136,7 +136,7 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
-          sudo git clone --depth=1 --single-branch --branch=trunk http://ghp:${{ secrets.GITHUB_TOKEN }}@github.com/CE1CECL/android android-trunk
+          sudo git clone --depth=1 --single-branch --branch=trunk http://${{ github.repository_owner }}:${{ secrets.GITHUB_TOKEN }}@${{ github.server_url }}:/${{ github.repository }} android-trunk
           cd android-trunk
           sudo rm -rf android-gingerbread-full_armv5-userdebug-rootfs.tar.gz
           sudo git add -Avf
@@ -195,8 +195,8 @@ jobs:
           echo "lunch \$2" | sudo tee -a build-android.sh
           echo "make -j4 droid" | sudo tee -a build-android.sh
           sudo chmod 0777 build-android.sh
-          sudo git clone --depth=1 --single-branch http://github.com/CE1CECL/JDK android-javadk
-          sudo git clone --depth=1 --single-branch --branch=gingerbread http://github.com/CE1CECL/android android-gingerbread
+          sudo git clone --depth=1 --single-branch http://${{ github.server_url }}:/${{ github.repository_owner }}/JDK android-javadk
+          sudo git clone --depth=1 --single-branch --branch=gingerbread http://${{ github.server_url }}:/${{ github.repository }} android-gingerbread
           cd android-gingerbread
           sudo rm -rf .git
           sudo chroot .. ../build-android.sh $(basename $(pwd)) full_x86-userdebug
@@ -211,7 +211,7 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
-          sudo git clone --depth=1 --single-branch --branch=trunk http://ghp:${{ secrets.GITHUB_TOKEN }}@github.com/CE1CECL/android android-trunk
+          sudo git clone --depth=1 --single-branch --branch=trunk http://${{ github.repository_owner }}:${{ secrets.GITHUB_TOKEN }}@${{ github.server_url }}:/${{ github.repository }} android-trunk
           cd android-trunk
           sudo rm -rf android-gingerbread-full_x86-userdebug-rootfs.tar.gz
           sudo git add -Avf
@@ -270,8 +270,8 @@ jobs:
           echo "lunch \$2" | sudo tee -a build-android.sh
           echo "make -j4 droid" | sudo tee -a build-android.sh
           sudo chmod 0777 build-android.sh
-          sudo git clone --depth=1 --single-branch http://github.com/CE1CECL/JDK android-javadk
-          sudo git clone --depth=1 --single-branch --branch=CyanogenMod-gingerbread http://github.com/CE1CECL/android android-CyanogenMod-gingerbread
+          sudo git clone --depth=1 --single-branch http://${{ github.server_url }}:/${{ github.repository_owner }}/JDK android-javadk
+          sudo git clone --depth=1 --single-branch --branch=CyanogenMod-gingerbread http://${{ github.server_url }}:/${{ github.repository }} android-CyanogenMod-gingerbread
           cd android-CyanogenMod-gingerbread
           sudo rm -rf .git
           sudo chroot .. ../build-android.sh $(basename $(pwd)) full-userdebug
@@ -286,7 +286,7 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
-          sudo git clone --depth=1 --single-branch --branch=trunk http://ghp:${{ secrets.GITHUB_TOKEN }}@github.com/CE1CECL/android android-trunk
+          sudo git clone --depth=1 --single-branch --branch=trunk http://${{ github.repository_owner }}:${{ secrets.GITHUB_TOKEN }}@${{ github.server_url }}:/${{ github.repository }} android-trunk
           cd android-trunk
           sudo rm -rf android-CyanogenMod-gingerbread-full-userdebug-rootfs.tar.gz
           sudo git add -Avf
@@ -345,8 +345,8 @@ jobs:
           echo "lunch \$2" | sudo tee -a build-android.sh
           echo "make -j4 droid" | sudo tee -a build-android.sh
           sudo chmod 0777 build-android.sh
-          sudo git clone --depth=1 --single-branch http://github.com/CE1CECL/JDK android-javadk
-          sudo git clone --depth=1 --single-branch --branch=CyanogenMod-gingerbread http://github.com/CE1CECL/android android-CyanogenMod-gingerbread
+          sudo git clone --depth=1 --single-branch http://${{ github.server_url }}:/${{ github.repository_owner }}/JDK android-javadk
+          sudo git clone --depth=1 --single-branch --branch=CyanogenMod-gingerbread http://${{ github.server_url }}:/${{ github.repository }} android-CyanogenMod-gingerbread
           cd android-CyanogenMod-gingerbread
           sudo rm -rf .git
           sudo chroot .. ../build-android.sh $(basename $(pwd)) full_armv5-userdebug
@@ -361,7 +361,7 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
-          sudo git clone --depth=1 --single-branch --branch=trunk http://ghp:${{ secrets.GITHUB_TOKEN }}@github.com/CE1CECL/android android-trunk
+          sudo git clone --depth=1 --single-branch --branch=trunk http://${{ github.repository_owner }}:${{ secrets.GITHUB_TOKEN }}@${{ github.server_url }}:/${{ github.repository }} android-trunk
           cd android-trunk
           sudo rm -rf android-CyanogenMod-gingerbread-full_armv5-userdebug-rootfs.tar.gz
           sudo git add -Avf
@@ -420,8 +420,8 @@ jobs:
           echo "lunch \$2" | sudo tee -a build-android.sh
           echo "make -j4 droid" | sudo tee -a build-android.sh
           sudo chmod 0777 build-android.sh
-          sudo git clone --depth=1 --single-branch http://github.com/CE1CECL/JDK android-javadk
-          sudo git clone --depth=1 --single-branch --branch=CyanogenMod-gingerbread http://github.com/CE1CECL/android android-CyanogenMod-gingerbread
+          sudo git clone --depth=1 --single-branch http://${{ github.server_url }}:/${{ github.repository_owner }}/JDK android-javadk
+          sudo git clone --depth=1 --single-branch --branch=CyanogenMod-gingerbread http://${{ github.server_url }}:/${{ github.repository }} android-CyanogenMod-gingerbread
           cd android-CyanogenMod-gingerbread
           sudo rm -rf .git
           sudo chroot .. ../build-android.sh $(basename $(pwd)) full_x86-userdebug
@@ -436,7 +436,7 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
-          sudo git clone --depth=1 --single-branch --branch=trunk http://ghp:${{ secrets.GITHUB_TOKEN }}@github.com/CE1CECL/android android-trunk
+          sudo git clone --depth=1 --single-branch --branch=trunk http://${{ github.repository_owner }}:${{ secrets.GITHUB_TOKEN }}@${{ github.server_url }}:/${{ github.repository }} android-trunk
           cd android-trunk
           sudo rm -rf android-CyanogenMod-gingerbread-full_x86-userdebug-rootfs.tar.gz
           sudo git add -Avf
@@ -495,8 +495,8 @@ jobs:
           echo "lunch \$2" | sudo tee -a build-android.sh
           echo "make -j4 droid" | sudo tee -a build-android.sh
           sudo chmod 0777 build-android.sh
-          sudo git clone --depth=1 --single-branch http://github.com/CE1CECL/JDK android-javadk
-          sudo git clone --depth=1 --single-branch --branch=ics-mr1 http://github.com/CE1CECL/android android-ics-mr1
+          sudo git clone --depth=1 --single-branch http://${{ github.server_url }}:/${{ github.repository_owner }}/JDK android-javadk
+          sudo git clone --depth=1 --single-branch --branch=ics-mr1 http://${{ github.server_url }}:/${{ github.repository }} android-ics-mr1
           cd android-ics-mr1
           sudo rm -rf .git
           sudo chroot .. ../build-android.sh $(basename $(pwd)) full-userdebug
@@ -511,7 +511,7 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
-          sudo git clone --depth=1 --single-branch --branch=trunk http://ghp:${{ secrets.GITHUB_TOKEN }}@github.com/CE1CECL/android android-trunk
+          sudo git clone --depth=1 --single-branch --branch=trunk http://${{ github.repository_owner }}:${{ secrets.GITHUB_TOKEN }}@${{ github.server_url }}:/${{ github.repository }} android-trunk
           cd android-trunk
           sudo rm -rf android-ics-mr1-full-userdebug-rootfs.tar.gz
           sudo git add -Avf
@@ -570,8 +570,8 @@ jobs:
           echo "lunch \$2" | sudo tee -a build-android.sh
           echo "make -j4 droid" | sudo tee -a build-android.sh
           sudo chmod 0777 build-android.sh
-          sudo git clone --depth=1 --single-branch http://github.com/CE1CECL/JDK android-javadk
-          sudo git clone --depth=1 --single-branch --branch=ics-mr1 http://github.com/CE1CECL/android android-ics-mr1
+          sudo git clone --depth=1 --single-branch http://${{ github.server_url }}:/${{ github.repository_owner }}/JDK android-javadk
+          sudo git clone --depth=1 --single-branch --branch=ics-mr1 http://${{ github.server_url }}:/${{ github.repository }} android-ics-mr1
           cd android-ics-mr1
           sudo rm -rf .git
           sudo chroot .. ../build-android.sh $(basename $(pwd)) full_armv5-userdebug
@@ -586,7 +586,7 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
-          sudo git clone --depth=1 --single-branch --branch=trunk http://ghp:${{ secrets.GITHUB_TOKEN }}@github.com/CE1CECL/android android-trunk
+          sudo git clone --depth=1 --single-branch --branch=trunk http://${{ github.repository_owner }}:${{ secrets.GITHUB_TOKEN }}@${{ github.server_url }}:/${{ github.repository }} android-trunk
           cd android-trunk
           sudo rm -rf android-ics-mr1-full_armv5-userdebug-rootfs.tar.gz
           sudo git add -Avf
@@ -645,8 +645,8 @@ jobs:
           echo "lunch \$2" | sudo tee -a build-android.sh
           echo "make -j4 droid" | sudo tee -a build-android.sh
           sudo chmod 0777 build-android.sh
-          sudo git clone --depth=1 --single-branch http://github.com/CE1CECL/JDK android-javadk
-          sudo git clone --depth=1 --single-branch --branch=ics-mr1 http://github.com/CE1CECL/android android-ics-mr1
+          sudo git clone --depth=1 --single-branch http://${{ github.server_url }}:/${{ github.repository_owner }}/JDK android-javadk
+          sudo git clone --depth=1 --single-branch --branch=ics-mr1 http://${{ github.server_url }}:/${{ github.repository }} android-ics-mr1
           cd android-ics-mr1
           sudo rm -rf .git
           sudo chroot .. ../build-android.sh $(basename $(pwd)) full_x86-userdebug
@@ -661,7 +661,7 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
-          sudo git clone --depth=1 --single-branch --branch=trunk http://ghp:${{ secrets.GITHUB_TOKEN }}@github.com/CE1CECL/android android-trunk
+          sudo git clone --depth=1 --single-branch --branch=trunk http://${{ github.repository_owner }}:${{ secrets.GITHUB_TOKEN }}@${{ github.server_url }}:/${{ github.repository }} android-trunk
           cd android-trunk
           sudo rm -rf android-ics-mr1-full_x86-userdebug-rootfs.tar.gz
           sudo git add -Avf
@@ -720,8 +720,8 @@ jobs:
           echo "lunch \$2" | sudo tee -a build-android.sh
           echo "make -j4 droid" | sudo tee -a build-android.sh
           sudo chmod 0777 build-android.sh
-          sudo git clone --depth=1 --single-branch http://github.com/CE1CECL/JDK android-javadk
-          sudo git clone --depth=1 --single-branch --branch=CyanogenMod-ics-mr1 http://github.com/CE1CECL/android android-CyanogenMod-ics-mr1
+          sudo git clone --depth=1 --single-branch http://${{ github.server_url }}:/${{ github.repository_owner }}/JDK android-javadk
+          sudo git clone --depth=1 --single-branch --branch=CyanogenMod-ics-mr1 http://${{ github.server_url }}:/${{ github.repository }} android-CyanogenMod-ics-mr1
           cd android-CyanogenMod-ics-mr1
           sudo rm -rf .git
           sudo chroot .. ../build-android.sh $(basename $(pwd)) full-userdebug
@@ -736,7 +736,7 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
-          sudo git clone --depth=1 --single-branch --branch=trunk http://ghp:${{ secrets.GITHUB_TOKEN }}@github.com/CE1CECL/android android-trunk
+          sudo git clone --depth=1 --single-branch --branch=trunk http://${{ github.repository_owner }}:${{ secrets.GITHUB_TOKEN }}@${{ github.server_url }}:/${{ github.repository }} android-trunk
           cd android-trunk
           sudo rm -rf android-CyanogenMod-ics-mr1-full-userdebug-rootfs.tar.gz
           sudo git add -Avf
@@ -795,8 +795,8 @@ jobs:
           echo "lunch \$2" | sudo tee -a build-android.sh
           echo "make -j4 droid" | sudo tee -a build-android.sh
           sudo chmod 0777 build-android.sh
-          sudo git clone --depth=1 --single-branch http://github.com/CE1CECL/JDK android-javadk
-          sudo git clone --depth=1 --single-branch --branch=CyanogenMod-ics-mr1 http://github.com/CE1CECL/android android-CyanogenMod-ics-mr1
+          sudo git clone --depth=1 --single-branch http://${{ github.server_url }}:/${{ github.repository_owner }}/JDK android-javadk
+          sudo git clone --depth=1 --single-branch --branch=CyanogenMod-ics-mr1 http://${{ github.server_url }}:/${{ github.repository }} android-CyanogenMod-ics-mr1
           cd android-CyanogenMod-ics-mr1
           sudo rm -rf .git
           sudo chroot .. ../build-android.sh $(basename $(pwd)) full_armv5-userdebug
@@ -811,7 +811,7 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
-          sudo git clone --depth=1 --single-branch --branch=trunk http://ghp:${{ secrets.GITHUB_TOKEN }}@github.com/CE1CECL/android android-trunk
+          sudo git clone --depth=1 --single-branch --branch=trunk http://${{ github.repository_owner }}:${{ secrets.GITHUB_TOKEN }}@${{ github.server_url }}:/${{ github.repository }} android-trunk
           cd android-trunk
           sudo rm -rf android-CyanogenMod-ics-mr1-full_armv5-userdebug-rootfs.tar.gz
           sudo git add -Avf
@@ -870,8 +870,8 @@ jobs:
           echo "lunch \$2" | sudo tee -a build-android.sh
           echo "make -j4 droid" | sudo tee -a build-android.sh
           sudo chmod 0777 build-android.sh
-          sudo git clone --depth=1 --single-branch http://github.com/CE1CECL/JDK android-javadk
-          sudo git clone --depth=1 --single-branch --branch=CyanogenMod-ics-mr1 http://github.com/CE1CECL/android android-CyanogenMod-ics-mr1
+          sudo git clone --depth=1 --single-branch http://${{ github.server_url }}:/${{ github.repository_owner }}/JDK android-javadk
+          sudo git clone --depth=1 --single-branch --branch=CyanogenMod-ics-mr1 http://${{ github.server_url }}:/${{ github.repository }} android-CyanogenMod-ics-mr1
           cd android-CyanogenMod-ics-mr1
           sudo rm -rf .git
           sudo chroot .. ../build-android.sh $(basename $(pwd)) full_x86-userdebug
@@ -886,7 +886,7 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
-          sudo git clone --depth=1 --single-branch --branch=trunk http://ghp:${{ secrets.GITHUB_TOKEN }}@github.com/CE1CECL/android android-trunk
+          sudo git clone --depth=1 --single-branch --branch=trunk http://${{ github.repository_owner }}:${{ secrets.GITHUB_TOKEN }}@${{ github.server_url }}:/${{ github.repository }} android-trunk
           cd android-trunk
           sudo rm -rf android-CyanogenMod-ics-mr1-full_x86-userdebug-rootfs.tar.gz
           sudo git add -Avf
@@ -945,8 +945,8 @@ jobs:
           echo "lunch \$2" | sudo tee -a build-android.sh
           echo "make -j4 droid" | sudo tee -a build-android.sh
           sudo chmod 0777 build-android.sh
-          sudo git clone --depth=1 --single-branch http://github.com/CE1CECL/JDK android-javadk
-          sudo git clone --depth=1 --single-branch --branch=jb-mr2.0.0 http://github.com/CE1CECL/android android-jb-mr2.0.0
+          sudo git clone --depth=1 --single-branch http://${{ github.server_url }}:/${{ github.repository_owner }}/JDK android-javadk
+          sudo git clone --depth=1 --single-branch --branch=jb-mr2.0.0 http://${{ github.server_url }}:/${{ github.repository }} android-jb-mr2.0.0
           cd android-jb-mr2.0.0
           sudo rm -rf .git
           sudo chroot .. ../build-android.sh $(basename $(pwd)) full-userdebug
@@ -961,7 +961,7 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
-          sudo git clone --depth=1 --single-branch --branch=trunk http://ghp:${{ secrets.GITHUB_TOKEN }}@github.com/CE1CECL/android android-trunk
+          sudo git clone --depth=1 --single-branch --branch=trunk http://${{ github.repository_owner }}:${{ secrets.GITHUB_TOKEN }}@${{ github.server_url }}:/${{ github.repository }} android-trunk
           cd android-trunk
           sudo rm -rf android-jb-mr2.0.0-full-userdebug-rootfs.tar.gz
           sudo git add -Avf
@@ -1020,8 +1020,8 @@ jobs:
           echo "lunch \$2" | sudo tee -a build-android.sh
           echo "make -j4 droid" | sudo tee -a build-android.sh
           sudo chmod 0777 build-android.sh
-          sudo git clone --depth=1 --single-branch http://github.com/CE1CECL/JDK android-javadk
-          sudo git clone --depth=1 --single-branch --branch=jb-mr2.0.0 http://github.com/CE1CECL/android android-jb-mr2.0.0
+          sudo git clone --depth=1 --single-branch http://${{ github.server_url }}:/${{ github.repository_owner }}/JDK android-javadk
+          sudo git clone --depth=1 --single-branch --branch=jb-mr2.0.0 http://${{ github.server_url }}:/${{ github.repository }} android-jb-mr2.0.0
           cd android-jb-mr2.0.0
           sudo rm -rf .git
           sudo chroot .. ../build-android.sh $(basename $(pwd)) full_armv5-userdebug
@@ -1036,7 +1036,7 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
-          sudo git clone --depth=1 --single-branch --branch=trunk http://ghp:${{ secrets.GITHUB_TOKEN }}@github.com/CE1CECL/android android-trunk
+          sudo git clone --depth=1 --single-branch --branch=trunk http://${{ github.repository_owner }}:${{ secrets.GITHUB_TOKEN }}@${{ github.server_url }}:/${{ github.repository }} android-trunk
           cd android-trunk
           sudo rm -rf android-jb-mr2.0.0-full_armv5-userdebug-rootfs.tar.gz
           sudo git add -Avf
@@ -1095,8 +1095,8 @@ jobs:
           echo "lunch \$2" | sudo tee -a build-android.sh
           echo "make -j4 droid" | sudo tee -a build-android.sh
           sudo chmod 0777 build-android.sh
-          sudo git clone --depth=1 --single-branch http://github.com/CE1CECL/JDK android-javadk
-          sudo git clone --depth=1 --single-branch --branch=jb-mr2.0.0 http://github.com/CE1CECL/android android-jb-mr2.0.0
+          sudo git clone --depth=1 --single-branch http://${{ github.server_url }}:/${{ github.repository_owner }}/JDK android-javadk
+          sudo git clone --depth=1 --single-branch --branch=jb-mr2.0.0 http://${{ github.server_url }}:/${{ github.repository }} android-jb-mr2.0.0
           cd android-jb-mr2.0.0
           sudo rm -rf .git
           sudo chroot .. ../build-android.sh $(basename $(pwd)) full_x86-userdebug
@@ -1111,7 +1111,7 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
-          sudo git clone --depth=1 --single-branch --branch=trunk http://ghp:${{ secrets.GITHUB_TOKEN }}@github.com/CE1CECL/android android-trunk
+          sudo git clone --depth=1 --single-branch --branch=trunk http://${{ github.repository_owner }}:${{ secrets.GITHUB_TOKEN }}@${{ github.server_url }}:/${{ github.repository }} android-trunk
           cd android-trunk
           sudo rm -rf android-jb-mr2.0.0-full_x86-userdebug-rootfs.tar.gz
           sudo git add -Avf
@@ -1170,8 +1170,8 @@ jobs:
           echo "lunch \$2" | sudo tee -a build-android.sh
           echo "make -j4 droid" | sudo tee -a build-android.sh
           sudo chmod 0777 build-android.sh
-          sudo git clone --depth=1 --single-branch http://github.com/CE1CECL/JDK android-javadk
-          sudo git clone --depth=1 --single-branch --branch=CyanogenMod-jb-mr2.0.0 http://github.com/CE1CECL/android android-CyanogenMod-jb-mr2.0.0
+          sudo git clone --depth=1 --single-branch http://${{ github.server_url }}:/${{ github.repository_owner }}/JDK android-javadk
+          sudo git clone --depth=1 --single-branch --branch=CyanogenMod-jb-mr2.0.0 http://${{ github.server_url }}:/${{ github.repository }} android-CyanogenMod-jb-mr2.0.0
           cd android-CyanogenMod-jb-mr2.0.0
           sudo rm -rf .git
           sudo chroot .. ../build-android.sh $(basename $(pwd)) full-userdebug
@@ -1186,7 +1186,7 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
-          sudo git clone --depth=1 --single-branch --branch=trunk http://ghp:${{ secrets.GITHUB_TOKEN }}@github.com/CE1CECL/android android-trunk
+          sudo git clone --depth=1 --single-branch --branch=trunk http://${{ github.repository_owner }}:${{ secrets.GITHUB_TOKEN }}@${{ github.server_url }}:/${{ github.repository }} android-trunk
           cd android-trunk
           sudo rm -rf android-CyanogenMod-jb-mr2_0_0-full-userdebug-rootfs.tar.gz
           sudo git add -Avf
@@ -1245,8 +1245,8 @@ jobs:
           echo "lunch \$2" | sudo tee -a build-android.sh
           echo "make -j4 droid" | sudo tee -a build-android.sh
           sudo chmod 0777 build-android.sh
-          sudo git clone --depth=1 --single-branch http://github.com/CE1CECL/JDK android-javadk
-          sudo git clone --depth=1 --single-branch --branch=CyanogenMod-jb-mr2.0.0 http://github.com/CE1CECL/android android-CyanogenMod-jb-mr2.0.0
+          sudo git clone --depth=1 --single-branch http://${{ github.server_url }}:/${{ github.repository_owner }}/JDK android-javadk
+          sudo git clone --depth=1 --single-branch --branch=CyanogenMod-jb-mr2.0.0 http://${{ github.server_url }}:/${{ github.repository }} android-CyanogenMod-jb-mr2.0.0
           cd android-CyanogenMod-jb-mr2.0.0
           sudo rm -rf .git
           sudo chroot .. ../build-android.sh $(basename $(pwd)) full_armv5-userdebug
@@ -1261,7 +1261,7 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
-          sudo git clone --depth=1 --single-branch --branch=trunk http://ghp:${{ secrets.GITHUB_TOKEN }}@github.com/CE1CECL/android android-trunk
+          sudo git clone --depth=1 --single-branch --branch=trunk http://${{ github.repository_owner }}:${{ secrets.GITHUB_TOKEN }}@${{ github.server_url }}:/${{ github.repository }} android-trunk
           cd android-trunk
           sudo rm -rf android-CyanogenMod-jb-mr2_0_0-full_armv5-userdebug-rootfs.tar.gz
           sudo git add -Avf
@@ -1320,8 +1320,8 @@ jobs:
           echo "lunch \$2" | sudo tee -a build-android.sh
           echo "make -j4 droid" | sudo tee -a build-android.sh
           sudo chmod 0777 build-android.sh
-          sudo git clone --depth=1 --single-branch http://github.com/CE1CECL/JDK android-javadk
-          sudo git clone --depth=1 --single-branch --branch=CyanogenMod-jb-mr2.0.0 http://github.com/CE1CECL/android android-CyanogenMod-jb-mr2.0.0
+          sudo git clone --depth=1 --single-branch http://${{ github.server_url }}:/${{ github.repository_owner }}/JDK android-javadk
+          sudo git clone --depth=1 --single-branch --branch=CyanogenMod-jb-mr2.0.0 http://${{ github.server_url }}:/${{ github.repository }} android-CyanogenMod-jb-mr2.0.0
           cd android-CyanogenMod-jb-mr2.0.0
           sudo rm -rf .git
           sudo chroot .. ../build-android.sh $(basename $(pwd)) full_x86-userdebug
@@ -1336,7 +1336,7 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
-          sudo git clone --depth=1 --single-branch --branch=trunk http://ghp:${{ secrets.GITHUB_TOKEN }}@github.com/CE1CECL/android android-trunk
+          sudo git clone --depth=1 --single-branch --branch=trunk http://${{ github.repository_owner }}:${{ secrets.GITHUB_TOKEN }}@${{ github.server_url }}:/${{ github.repository }} android-trunk
           cd android-trunk
           sudo rm -rf android-CyanogenMod-jb-mr2_0_0-full_x86-userdebug-rootfs.tar.gz
           sudo git add -Avf
@@ -1395,8 +1395,8 @@ jobs:
           echo "lunch \$2" | sudo tee -a build-android.sh
           echo "make -j4 droid" | sudo tee -a build-android.sh
           sudo chmod 0777 build-android.sh
-          sudo git clone --depth=1 --single-branch http://github.com/CE1CECL/JDK android-javadk
-          sudo git clone --depth=1 --single-branch --branch=kitkat-mr2.2 http://github.com/CE1CECL/android android-kitkat-mr2.2
+          sudo git clone --depth=1 --single-branch http://${{ github.server_url }}:/${{ github.repository_owner }}/JDK android-javadk
+          sudo git clone --depth=1 --single-branch --branch=kitkat-mr2.2 http://${{ github.server_url }}:/${{ github.repository }} android-kitkat-mr2.2
           cd android-kitkat-mr2.2
           sudo rm -rf .git
           sudo chroot .. ../build-android.sh $(basename $(pwd)) full-userdebug
@@ -1411,7 +1411,7 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
-          sudo git clone --depth=1 --single-branch --branch=trunk http://ghp:${{ secrets.GITHUB_TOKEN }}@github.com/CE1CECL/android android-trunk
+          sudo git clone --depth=1 --single-branch --branch=trunk http://${{ github.repository_owner }}:${{ secrets.GITHUB_TOKEN }}@${{ github.server_url }}:/${{ github.repository }} android-trunk
           cd android-trunk
           sudo rm -rf android-kitkat-mr2_2-full-userdebug-rootfs.tar.gz
           sudo git add -Avf
@@ -1470,8 +1470,8 @@ jobs:
           echo "lunch \$2" | sudo tee -a build-android.sh
           echo "make -j4 droid" | sudo tee -a build-android.sh
           sudo chmod 0777 build-android.sh
-          sudo git clone --depth=1 --single-branch http://github.com/CE1CECL/JDK android-javadk
-          sudo git clone --depth=1 --single-branch --branch=kitkat-mr2.2 http://github.com/CE1CECL/android android-kitkat-mr2.2
+          sudo git clone --depth=1 --single-branch http://${{ github.server_url }}:/${{ github.repository_owner }}/JDK android-javadk
+          sudo git clone --depth=1 --single-branch --branch=kitkat-mr2.2 http://${{ github.server_url }}:/${{ github.repository }} android-kitkat-mr2.2
           cd android-kitkat-mr2.2
           sudo rm -rf .git
           sudo chroot .. ../build-android.sh $(basename $(pwd)) full_armv5-userdebug
@@ -1486,7 +1486,7 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
-          sudo git clone --depth=1 --single-branch --branch=trunk http://ghp:${{ secrets.GITHUB_TOKEN }}@github.com/CE1CECL/android android-trunk
+          sudo git clone --depth=1 --single-branch --branch=trunk http://${{ github.repository_owner }}:${{ secrets.GITHUB_TOKEN }}@${{ github.server_url }}:/${{ github.repository }} android-trunk
           cd android-trunk
           sudo rm -rf android-kitkat-mr2_2-full_armv5-userdebug-rootfs.tar.gz
           sudo git add -Avf
@@ -1545,8 +1545,8 @@ jobs:
           echo "lunch \$2" | sudo tee -a build-android.sh
           echo "make -j4 droid" | sudo tee -a build-android.sh
           sudo chmod 0777 build-android.sh
-          sudo git clone --depth=1 --single-branch http://github.com/CE1CECL/JDK android-javadk
-          sudo git clone --depth=1 --single-branch --branch=kitkat-mr2.2 http://github.com/CE1CECL/android android-kitkat-mr2.2
+          sudo git clone --depth=1 --single-branch http://${{ github.server_url }}:/${{ github.repository_owner }}/JDK android-javadk
+          sudo git clone --depth=1 --single-branch --branch=kitkat-mr2.2 http://${{ github.server_url }}:/${{ github.repository }} android-kitkat-mr2.2
           cd android-kitkat-mr2.2
           sudo rm -rf .git
           sudo chroot .. ../build-android.sh $(basename $(pwd)) full_x86-userdebug
@@ -1561,7 +1561,7 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
-          sudo git clone --depth=1 --single-branch --branch=trunk http://ghp:${{ secrets.GITHUB_TOKEN }}@github.com/CE1CECL/android android-trunk
+          sudo git clone --depth=1 --single-branch --branch=trunk http://${{ github.repository_owner }}:${{ secrets.GITHUB_TOKEN }}@${{ github.server_url }}:/${{ github.repository }} android-trunk
           cd android-trunk
           sudo rm -rf android-kitkat-mr2_2-full_x86-userdebug-rootfs.tar.gz
           sudo git add -Avf
@@ -1620,8 +1620,8 @@ jobs:
           echo "lunch \$2" | sudo tee -a build-android.sh
           echo "make -j4 droid" | sudo tee -a build-android.sh
           sudo chmod 0777 build-android.sh
-          sudo git clone --depth=1 --single-branch http://github.com/CE1CECL/JDK android-javadk
-          sudo git clone --depth=1 --single-branch --branch=CyanogenMod-kitkat-mr2.2 http://github.com/CE1CECL/android android-CyanogenMod-kitkat-mr2.2
+          sudo git clone --depth=1 --single-branch http://${{ github.server_url }}:/${{ github.repository_owner }}/JDK android-javadk
+          sudo git clone --depth=1 --single-branch --branch=CyanogenMod-kitkat-mr2.2 http://${{ github.server_url }}:/${{ github.repository }} android-CyanogenMod-kitkat-mr2.2
           cd android-CyanogenMod-kitkat-mr2.2
           sudo rm -rf .git
           sudo chroot .. ../build-android.sh $(basename $(pwd)) full-userdebug
@@ -1636,7 +1636,7 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
-          sudo git clone --depth=1 --single-branch --branch=trunk http://ghp:${{ secrets.GITHUB_TOKEN }}@github.com/CE1CECL/android android-trunk
+          sudo git clone --depth=1 --single-branch --branch=trunk http://${{ github.repository_owner }}:${{ secrets.GITHUB_TOKEN }}@${{ github.server_url }}:/${{ github.repository }} android-trunk
           cd android-trunk
           sudo rm -rf android-CyanogenMod-kitkat-mr2_2-full-userdebug-rootfs.tar.gz
           sudo git add -Avf
@@ -1695,8 +1695,8 @@ jobs:
           echo "lunch \$2" | sudo tee -a build-android.sh
           echo "make -j4 droid" | sudo tee -a build-android.sh
           sudo chmod 0777 build-android.sh
-          sudo git clone --depth=1 --single-branch http://github.com/CE1CECL/JDK android-javadk
-          sudo git clone --depth=1 --single-branch --branch=CyanogenMod-kitkat-mr2.2 http://github.com/CE1CECL/android android-CyanogenMod-kitkat-mr2.2
+          sudo git clone --depth=1 --single-branch http://${{ github.server_url }}:/${{ github.repository_owner }}/JDK android-javadk
+          sudo git clone --depth=1 --single-branch --branch=CyanogenMod-kitkat-mr2.2 http://${{ github.server_url }}:/${{ github.repository }} android-CyanogenMod-kitkat-mr2.2
           cd android-CyanogenMod-kitkat-mr2.2
           sudo rm -rf .git
           sudo chroot .. ../build-android.sh $(basename $(pwd)) full_armv5-userdebug
@@ -1711,7 +1711,7 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
-          sudo git clone --depth=1 --single-branch --branch=trunk http://ghp:${{ secrets.GITHUB_TOKEN }}@github.com/CE1CECL/android android-trunk
+          sudo git clone --depth=1 --single-branch --branch=trunk http://${{ github.repository_owner }}:${{ secrets.GITHUB_TOKEN }}@${{ github.server_url }}:/${{ github.repository }} android-trunk
           cd android-trunk
           sudo rm -rf android-CyanogenMod-kitkat-mr2_2-full_armv5-userdebug-rootfs.tar.gz
           sudo git add -Avf
@@ -1770,8 +1770,8 @@ jobs:
           echo "lunch \$2" | sudo tee -a build-android.sh
           echo "make -j4 droid" | sudo tee -a build-android.sh
           sudo chmod 0777 build-android.sh
-          sudo git clone --depth=1 --single-branch http://github.com/CE1CECL/JDK android-javadk
-          sudo git clone --depth=1 --single-branch --branch=CyanogenMod-kitkat-mr2.2 http://github.com/CE1CECL/android android-CyanogenMod-kitkat-mr2.2
+          sudo git clone --depth=1 --single-branch http://${{ github.server_url }}:/${{ github.repository_owner }}/JDK android-javadk
+          sudo git clone --depth=1 --single-branch --branch=CyanogenMod-kitkat-mr2.2 http://${{ github.server_url }}:/${{ github.repository }} android-CyanogenMod-kitkat-mr2.2
           cd android-CyanogenMod-kitkat-mr2.2
           sudo rm -rf .git
           sudo chroot .. ../build-android.sh $(basename $(pwd)) full_x86-userdebug
@@ -1786,7 +1786,7 @@ jobs:
           sudo umount proc
           cd ..
           sudo rm -rf ubuntu-lucid
-          sudo git clone --depth=1 --single-branch --branch=trunk http://ghp:${{ secrets.GITHUB_TOKEN }}@github.com/CE1CECL/android android-trunk
+          sudo git clone --depth=1 --single-branch --branch=trunk http://${{ github.repository_owner }}:${{ secrets.GITHUB_TOKEN }}@${{ github.server_url }}:/${{ github.repository }} android-trunk
           cd android-trunk
           sudo rm -rf android-CyanogenMod-kitkat-mr2_2-full_x86-userdebug-rootfs.tar.gz
           sudo git add -Avf
