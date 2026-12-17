@@ -963,11 +963,11 @@ jobs:
           sudo rm -rf ubuntu-lucid
           sudo git clone --depth=1 --single-branch --branch=trunk https://${{ github.repository_owner }}:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }} android-trunk
           cd android-trunk
-          sudo rm -rf android-jb-mr2.0.0-full-userdebug-rootfs.tar.gz
+          sudo rm -rf android-jb-mr2_0_0-full-userdebug-rootfs.tar.gz
           sudo git add -Avf
-          sudo cp -rfna /android-jb-mr2.0.0-full-userdebug-rootfs.tar.gz ./
+          sudo cp -rfna /android-jb-mr2_0_0-full-userdebug-rootfs.tar.gz ./
           sudo git add -Avf
-          sudo git commit -s -m "android-jb-mr2.0.0-full-userdebug-rootfs"
+          sudo git commit -s -m "android-jb-mr2_0_0-full-userdebug-rootfs"
           sudo git push -f origin HEAD:refs/heads/trunk
           cd ..
           sudo rm -rf android-trunk
@@ -1038,11 +1038,11 @@ jobs:
           sudo rm -rf ubuntu-lucid
           sudo git clone --depth=1 --single-branch --branch=trunk https://${{ github.repository_owner }}:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }} android-trunk
           cd android-trunk
-          sudo rm -rf android-jb-mr2.0.0-full_armv5-userdebug-rootfs.tar.gz
+          sudo rm -rf android-jb-mr2_0_0-full_armv5-userdebug-rootfs.tar.gz
           sudo git add -Avf
-          sudo cp -rfna /android-jb-mr2.0.0-full_armv5-userdebug-rootfs.tar.gz ./
+          sudo cp -rfna /android-jb-mr2_0_0-full_armv5-userdebug-rootfs.tar.gz ./
           sudo git add -Avf
-          sudo git commit -s -m "android-jb-mr2.0.0-full_armv5-userdebug-rootfs"
+          sudo git commit -s -m "android-jb-mr2_0_0-full_armv5-userdebug-rootfs"
           sudo git push -f origin HEAD:refs/heads/trunk
           cd ..
           sudo rm -rf android-trunk
@@ -1113,11 +1113,11 @@ jobs:
           sudo rm -rf ubuntu-lucid
           sudo git clone --depth=1 --single-branch --branch=trunk https://${{ github.repository_owner }}:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }} android-trunk
           cd android-trunk
-          sudo rm -rf android-jb-mr2.0.0-full_x86-userdebug-rootfs.tar.gz
+          sudo rm -rf android-jb-mr2_0_0-full_x86-userdebug-rootfs.tar.gz
           sudo git add -Avf
-          sudo cp -rfna /android-jb-mr2.0.0-full_x86-userdebug-rootfs.tar.gz ./
+          sudo cp -rfna /android-jb-mr2_0_0-full_x86-userdebug-rootfs.tar.gz ./
           sudo git add -Avf
-          sudo git commit -s -m "android-jb-mr2.0.0-full_x86-userdebug-rootfs"
+          sudo git commit -s -m "android-jb-mr2_0_0-full_x86-userdebug-rootfs"
           sudo git push -f origin HEAD:refs/heads/trunk
           cd ..
           sudo rm -rf android-trunk
