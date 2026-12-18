@@ -68,7 +68,7 @@ jobs:
           sudo cp -rfna /android-gingerbread-full-userdebug-rootfs.tar.gz ./
           sudo git add -Avf
           sudo git commit -s -m "android-gingerbread-full-userdebug-rootfs"
-          sudo git push -f origin HEAD:refs/heads/trunk
+          sudo git push -f origin HEAD:refs/heads/trunk || echo
           cd ..
           sudo rm -rf android-trunk
       - name: upload
@@ -143,7 +143,7 @@ jobs:
           sudo cp -rfna /android-gingerbread-full_armv5-userdebug-rootfs.tar.gz ./
           sudo git add -Avf
           sudo git commit -s -m "android-gingerbread-full_armv5-userdebug-rootfs"
-          sudo git push -f origin HEAD:refs/heads/trunk
+          sudo git push -f origin HEAD:refs/heads/trunk || echo
           cd ..
           sudo rm -rf android-trunk
       - name: upload
@@ -218,7 +218,7 @@ jobs:
           sudo cp -rfna /android-gingerbread-full_x86-userdebug-rootfs.tar.gz ./
           sudo git add -Avf
           sudo git commit -s -m "android-gingerbread-full_x86-userdebug-rootfs"
-          sudo git push -f origin HEAD:refs/heads/trunk
+          sudo git push -f origin HEAD:refs/heads/trunk || echo
           cd ..
           sudo rm -rf android-trunk
       - name: upload
@@ -293,7 +293,7 @@ jobs:
           sudo cp -rfna /android-CyanogenMod-gingerbread-full-userdebug-rootfs.tar.gz ./
           sudo git add -Avf
           sudo git commit -s -m "android-CyanogenMod-gingerbread-full-userdebug-rootfs"
-          sudo git push -f origin HEAD:refs/heads/trunk
+          sudo git push -f origin HEAD:refs/heads/trunk || echo
           cd ..
           sudo rm -rf android-trunk
       - name: upload
@@ -368,7 +368,7 @@ jobs:
           sudo cp -rfna /android-CyanogenMod-gingerbread-full_armv5-userdebug-rootfs.tar.gz ./
           sudo git add -Avf
           sudo git commit -s -m "android-CyanogenMod-gingerbread-full_armv5-userdebug-rootfs"
-          sudo git push -f origin HEAD:refs/heads/trunk
+          sudo git push -f origin HEAD:refs/heads/trunk || echo
           cd ..
           sudo rm -rf android-trunk
       - name: upload
@@ -443,7 +443,7 @@ jobs:
           sudo cp -rfna /android-CyanogenMod-gingerbread-full_x86-userdebug-rootfs.tar.gz ./
           sudo git add -Avf
           sudo git commit -s -m "android-CyanogenMod-gingerbread-full_x86-userdebug-rootfs"
-          sudo git push -f origin HEAD:refs/heads/trunk
+          sudo git push -f origin HEAD:refs/heads/trunk || echo
           cd ..
           sudo rm -rf android-trunk
       - name: upload
@@ -518,7 +518,7 @@ jobs:
           sudo cp -rfna /android-ics-mr1-full-userdebug-rootfs.tar.gz ./
           sudo git add -Avf
           sudo git commit -s -m "android-ics-mr1-full-userdebug-rootfs"
-          sudo git push -f origin HEAD:refs/heads/trunk
+          sudo git push -f origin HEAD:refs/heads/trunk || echo
           cd ..
           sudo rm -rf android-trunk
       - name: upload
@@ -593,7 +593,7 @@ jobs:
           sudo cp -rfna /android-ics-mr1-full_armv5-userdebug-rootfs.tar.gz ./
           sudo git add -Avf
           sudo git commit -s -m "android-ics-mr1-full_armv5-userdebug-rootfs"
-          sudo git push -f origin HEAD:refs/heads/trunk
+          sudo git push -f origin HEAD:refs/heads/trunk || echo
           cd ..
           sudo rm -rf android-trunk
       - name: upload
@@ -668,7 +668,7 @@ jobs:
           sudo cp -rfna /android-ics-mr1-full_x86-userdebug-rootfs.tar.gz ./
           sudo git add -Avf
           sudo git commit -s -m "android-ics-mr1-full_x86-userdebug-rootfs"
-          sudo git push -f origin HEAD:refs/heads/trunk
+          sudo git push -f origin HEAD:refs/heads/trunk || echo
           cd ..
           sudo rm -rf android-trunk
       - name: upload
@@ -743,7 +743,7 @@ jobs:
           sudo cp -rfna /android-CyanogenMod-ics-mr1-full-userdebug-rootfs.tar.gz ./
           sudo git add -Avf
           sudo git commit -s -m "android-CyanogenMod-ics-mr1-full-userdebug-rootfs"
-          sudo git push -f origin HEAD:refs/heads/trunk
+          sudo git push -f origin HEAD:refs/heads/trunk || echo
           cd ..
           sudo rm -rf android-trunk
       - name: upload
@@ -818,7 +818,7 @@ jobs:
           sudo cp -rfna /android-CyanogenMod-ics-mr1-full_armv5-userdebug-rootfs.tar.gz ./
           sudo git add -Avf
           sudo git commit -s -m "android-CyanogenMod-ics-mr1-full_armv5-userdebug-rootfs"
-          sudo git push -f origin HEAD:refs/heads/trunk
+          sudo git push -f origin HEAD:refs/heads/trunk || echo
           cd ..
           sudo rm -rf android-trunk
       - name: upload
@@ -893,7 +893,7 @@ jobs:
           sudo cp -rfna /android-CyanogenMod-ics-mr1-full_x86-userdebug-rootfs.tar.gz ./
           sudo git add -Avf
           sudo git commit -s -m "android-CyanogenMod-ics-mr1-full_x86-userdebug-rootfs"
-          sudo git push -f origin HEAD:refs/heads/trunk
+          sudo git push -f origin HEAD:refs/heads/trunk || echo
           cd ..
           sudo rm -rf android-trunk
       - name: upload
@@ -968,7 +968,7 @@ jobs:
           sudo cp -rfna /android-jb-mr2_0_0-full-userdebug-rootfs.tar.gz ./
           sudo git add -Avf
           sudo git commit -s -m "android-jb-mr2_0_0-full-userdebug-rootfs"
-          sudo git push -f origin HEAD:refs/heads/trunk
+          sudo git push -f origin HEAD:refs/heads/trunk || echo
           cd ..
           sudo rm -rf android-trunk
       - name: upload
@@ -1043,7 +1043,7 @@ jobs:
           sudo cp -rfna /android-jb-mr2_0_0-full_armv5-userdebug-rootfs.tar.gz ./
           sudo git add -Avf
           sudo git commit -s -m "android-jb-mr2_0_0-full_armv5-userdebug-rootfs"
-          sudo git push -f origin HEAD:refs/heads/trunk
+          sudo git push -f origin HEAD:refs/heads/trunk || echo
           cd ..
           sudo rm -rf android-trunk
       - name: upload
@@ -1118,7 +1118,7 @@ jobs:
           sudo cp -rfna /android-jb-mr2_0_0-full_x86-userdebug-rootfs.tar.gz ./
           sudo git add -Avf
           sudo git commit -s -m "android-jb-mr2_0_0-full_x86-userdebug-rootfs"
-          sudo git push -f origin HEAD:refs/heads/trunk
+          sudo git push -f origin HEAD:refs/heads/trunk || echo
           cd ..
           sudo rm -rf android-trunk
       - name: upload
@@ -1193,7 +1193,7 @@ jobs:
           sudo cp -rfna /android-CyanogenMod-jb-mr2_0_0-full-userdebug-rootfs.tar.gz ./
           sudo git add -Avf
           sudo git commit -s -m "android-CyanogenMod-jb-mr2_0_0-full-userdebug-rootfs"
-          sudo git push -f origin HEAD:refs/heads/trunk
+          sudo git push -f origin HEAD:refs/heads/trunk || echo
           cd ..
           sudo rm -rf android-trunk
       - name: upload
@@ -1268,7 +1268,7 @@ jobs:
           sudo cp -rfna /android-CyanogenMod-jb-mr2_0_0-full_armv5-userdebug-rootfs.tar.gz ./
           sudo git add -Avf
           sudo git commit -s -m "android-CyanogenMod-jb-mr2_0_0-full_armv5-userdebug-rootfs"
-          sudo git push -f origin HEAD:refs/heads/trunk
+          sudo git push -f origin HEAD:refs/heads/trunk || echo
           cd ..
           sudo rm -rf android-trunk
       - name: upload
@@ -1343,7 +1343,7 @@ jobs:
           sudo cp -rfna /android-CyanogenMod-jb-mr2_0_0-full_x86-userdebug-rootfs.tar.gz ./
           sudo git add -Avf
           sudo git commit -s -m "android-CyanogenMod-jb-mr2_0_0-full_x86-userdebug-rootfs"
-          sudo git push -f origin HEAD:refs/heads/trunk
+          sudo git push -f origin HEAD:refs/heads/trunk || echo
           cd ..
           sudo rm -rf android-trunk
       - name: upload
@@ -1418,7 +1418,7 @@ jobs:
           sudo cp -rfna /android-kitkat-mr2_2-full-userdebug-rootfs.tar.gz ./
           sudo git add -Avf
           sudo git commit -s -m "android-kitkat-mr2_2-full-userdebug-rootfs"
-          sudo git push -f origin HEAD:refs/heads/trunk
+          sudo git push -f origin HEAD:refs/heads/trunk || echo
           cd ..
           sudo rm -rf android-trunk
       - name: upload
@@ -1493,7 +1493,7 @@ jobs:
           sudo cp -rfna /android-kitkat-mr2_2-full_armv5-userdebug-rootfs.tar.gz ./
           sudo git add -Avf
           sudo git commit -s -m "android-kitkat-mr2_2-full_armv5-userdebug-rootfs"
-          sudo git push -f origin HEAD:refs/heads/trunk
+          sudo git push -f origin HEAD:refs/heads/trunk || echo
           cd ..
           sudo rm -rf android-trunk
       - name: upload
@@ -1568,7 +1568,7 @@ jobs:
           sudo cp -rfna /android-kitkat-mr2_2-full_x86-userdebug-rootfs.tar.gz ./
           sudo git add -Avf
           sudo git commit -s -m "android-kitkat-mr2_2-full_x86-userdebug-rootfs"
-          sudo git push -f origin HEAD:refs/heads/trunk
+          sudo git push -f origin HEAD:refs/heads/trunk || echo
           cd ..
           sudo rm -rf android-trunk
       - name: upload
@@ -1643,7 +1643,7 @@ jobs:
           sudo cp -rfna /android-CyanogenMod-kitkat-mr2_2-full-userdebug-rootfs.tar.gz ./
           sudo git add -Avf
           sudo git commit -s -m "android-CyanogenMod-kitkat-mr2_2-full-userdebug-rootfs"
-          sudo git push -f origin HEAD:refs/heads/trunk
+          sudo git push -f origin HEAD:refs/heads/trunk || echo
           cd ..
           sudo rm -rf android-trunk
       - name: upload
@@ -1718,7 +1718,7 @@ jobs:
           sudo cp -rfna /android-CyanogenMod-kitkat-mr2_2-full_armv5-userdebug-rootfs.tar.gz ./
           sudo git add -Avf
           sudo git commit -s -m "android-CyanogenMod-kitkat-mr2_2-full_armv5-userdebug-rootfs"
-          sudo git push -f origin HEAD:refs/heads/trunk
+          sudo git push -f origin HEAD:refs/heads/trunk || echo
           cd ..
           sudo rm -rf android-trunk
       - name: upload
@@ -1793,7 +1793,7 @@ jobs:
           sudo cp -rfna /android-CyanogenMod-kitkat-mr2_2-full_x86-userdebug-rootfs.tar.gz ./
           sudo git add -Avf
           sudo git commit -s -m "android-CyanogenMod-kitkat-mr2_2-full_x86-userdebug-rootfs"
-          sudo git push -f origin HEAD:refs/heads/trunk
+          sudo git push -f origin HEAD:refs/heads/trunk || echo
           cd ..
           sudo rm -rf android-trunk
       - name: upload
