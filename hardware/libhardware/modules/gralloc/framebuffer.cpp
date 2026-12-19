@@ -117,7 +117,7 @@ static int fb_post(struct framebuffer_device_t* dev, buffer_handle_t buffer)
                 0, 0, (((((m->finfo.line_length * 8) / m->info.bits_per_pixel) != m->info.xres) && (((m->finfo.line_length * 8) / m->info.bits_per_pixel) != 0) && (m->info.xres != 0) && (m->info.xres_virtual != 0)) ? ((m->finfo.line_length * 8) / m->info.bits_per_pixel) : m->info.xres), (((m->info.yres != 0) && (m->info.yres_virtual != 0) && (m->info.yres != m->info.yres_virtual)) ? (m->finfo.smem_len / m->finfo.line_length) : m->info.yres),
                 &buffer_vaddr);
 
-        memcpy(fb_vaddr, buffer_vaddr, m->finfo.smem_len);
+        memcpy(fb_vaddr, buffer_vaddr, (((m->info.yres != 0) && (m->info.yres_virtual != 0) && (m->info.yres != m->info.yres_virtual)) ? m->finfo.smem_len : (m->finfo.line_length * m->info.yres))));
         
         m->base.unlock(&m->base, buffer); 
         m->base.unlock(&m->base, m->framebuffer); 
@@ -240,7 +240,7 @@ int mapFrameBufferLocked(struct private_module_t* module)
      */
 
     int err;
-    size_t fbSize = finfo.smem_len;
+    size_t fbSize = (((info.yres != 0) && (info.yres_virtual != 0) && (info.yres != info.yres_virtual)) ? finfo.smem_len : (finfo.line_length * info.yres));
     module->framebuffer = new private_handle_t(dup(fd), fbSize, 0);
 
     module->numBuffers = 1;
